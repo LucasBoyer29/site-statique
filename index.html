@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quelle pilule choisir ?</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            background: #111827;
+            color: #fff;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            width: min(700px, calc(100% - 32px));
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 32px;
+        }
+
+        .choices {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+        }
+
+        .choice {
+            min-width: 220px;
+            padding: 20px;
+            border-radius: 12px;
+            background: #1f2937;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        button {
+            border: 0;
+            border-radius: 8px;
+            padding: 14px 18px;
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .blue button {
+            background: #2563eb;
+        }
+
+        .red button {
+            background: #dc2626;
+        }
+
+        .score {
+            margin: 0;
+            color: #d1d5db;
+        }
+
+        .message {
+            margin: 24px 0 0;
+            color: #facc15;
+            font-weight: bold;
+        }
+
+        @media (max-width: 560px) {
+            .choices {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="choices">
+            <section class="html-css">
+                <form >
+                    <button href="./html-css/index.html">HTML - CSS</button>
+                </form>
+            </section>
+
+            <section class="html-tailwind">
+                <form>
+                    <button href="./html-tailwind/index.html" >HTML - TAILWIND</button>
+                </form>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

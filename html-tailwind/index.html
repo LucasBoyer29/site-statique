@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Klivio, les meilleures formations sur le développement personnel.">
     <title>Klivio — L’allié de votre progression</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
     <header class="site-header">
-        <div class="container navbar">
+        <div class="container navbar computerVersion">
             <a class="brand" href="#" aria-label="Klivio, accueil">
                 <img src="../images/logo.png" alt="Logo de Klivio">
             </a>
@@ -26,8 +30,34 @@
                 <a class="button button-small button-green" href="#contact">Inscription</a>
             </div>
         </div>
+        <div class="container menuBurger mobileVersion">
+            <a class="brand" href="#" aria-label="Klivio, accueil">
+                <img src="../images/logo.png" alt="Logo de Klivio">
+            </a>
+            <button type="button" class="burger" aria-label="Ouvrir le menu" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="nav-menu" class="nav-menu" aria-label="Menu principal" hidden>
+                <ul class="mobile-nav-links">
+                    <li><a href="#popular-formations">Formations populaires</a></li>
+                    <li><a href="#recent-formations">Formations récentes</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <form class="search" role="search" action="#popular-formations">
+                    <input type="search" name="q" placeholder="Rechercher" aria-label="Rechercher une formation">
+                    <button type="submit" aria-label="Lancer la recherche"><i class="fas fa-search"></i></button>
+                </form>
+                <div class="account-links">
+                    <a class="button button-small button-outline" href="#contact">Connexion</a>
+                    <a class="button button-small button-green" href="#contact">Inscription</a>
+                </div>
+            </nav>
+        </div>
     </header>
-
     <main id="contenu">
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero-content">
@@ -36,7 +66,6 @@
                 <a class="button" href="#formations">En savoir plus</a>
             </div>
         </section>
-
         <section class="section popular-section" id="popular-formations" aria-labelledby="popular-title">
             <div class="container">
                 <div class="section-heading">
@@ -102,7 +131,7 @@
                         <p class="rating" aria-label="5 étoiles sur 5">★★★★★</p>
                         <p class="course-description">Améliorez vos échanges et votre impact relationnel</p>
                     </article>
-                    <article class="course-card"> <!-- Maîtriser ses émotions --> 
+                    <article class="course-card"> <!-- Maîtriser ses émotions -->
                         <div class="course-image">
                             <img src="../images/img-course.png" alt="Maîtriser ses émotions">
                             <span class="price">15,99 € <p>60€</p></span> <!-- A modifier -->
@@ -138,27 +167,29 @@
                 </div>
             </div>
         </section>
-
         <section class="section testimonials" aria-labelledby="reviews-title">
             <div class="container">
                 <h2 class="center-heading" id="reviews-title">Avis clients</h2>
                 <div class="testimonial-grid">
                     <article class="testimonial">
-                        <img src="../images/juliette.png" alt="">
+                        <img src="../images/juliette.png" alt="Client Satisfait">
                         <h3>Juliette</h3>
                         <p class="rating" aria-label="5 étoiles sur 5">★★★★★</p>
-                        <blockquote>J’ai trouvé le parcours très bien structuré : vidéos courtes, quiz pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante — parfait pour se former en autonomie.</blockquote>
+                        <blockquote>J’ai trouvé le parcours très bien structuré : vidéos courtes, quiz pertinents et
+                            projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est
+                            claire et la progression est motivante — parfait pour se former en autonomie.</blockquote>
                     </article>
                     <article class="testimonial">
-                        <img src="../images/camille.png" alt="">
+                        <img src="../images/camille.png" alt="Client Satisfait">
                         <h3>Camille</h3>
                         <p class="rating" aria-label="5 étoiles sur 5">★★★★★</p>
-                        <blockquote>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</blockquote>
+                        <blockquote>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, le support et
+                            les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser
+                            rapidement.</blockquote>
                     </article>
                 </div>
             </div>
         </section>
-
         <section class="section">
             <div class="container feature">
                 <img src="../images/avantages.png" alt="Une apprenante sur son ordinateur">
@@ -171,7 +202,7 @@
                         <li>Contenu qualitatif et vérifié</li>
                         <li>Suivi en autonomie, 24h/24, 7j/7</li>
                         <li>Espaces d’échanges dédiés pour poser ses questions
-                        sur les formations</li>
+                            sur les formations</li>
                     </ul>
                 </div>
             </div>
@@ -181,12 +212,14 @@
             <div class="container feature feature-reverse">
                 <div>
                     <h2>Créez vos formations avec Klivio</h2>
-                    <p>Partagez votre expertise et développez votre activité avec une plateforme conçue pour les formateurs.</p>
+                    <p>Partagez votre expertise et développez votre activité avec une plateforme conçue pour les
+                        formateurs.</p>
                     <ul class="feature-list">
                         <li>Commission unique, au pourcentage sur les ventes</li>
                         <li>Mise en avant sur la plateforme</li>
                         <li>Contrôle total sur le cours : contenu, prix</li>
-                        <li>Fonctionnalités avancées : espace commentaires, QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes et gestion de codes promos</li>
+                        <li>Fonctionnalités avancées : espace commentaires, QCM, exercices, vidéos, téléchargement en
+                            PDF, suivi des statistiques des ventes et gestion de codes promos</li>
                         <li>Vous restez propriétaire de votre formation et conservez vos droits d’auteur</li>
                     </ul>
                     <p class="author-cta"><a class="button" href="#contact">Devenir formateur</a></p>
@@ -195,48 +228,54 @@
             </div>
         </section>
 
-        <section class="section about-section">
+        <section class="section about-section" id="about">
             <div class="container about-content">
                 <h2 class="center-heading">À propos de Klivio</h2>
-                <p>Klivio accompagne toutes celles et ceux qui souhaitent apprendre, évoluer et révéler leur potentiel. Notre catalogue rassemble des formations accessibles et concrètes autour du développement personnel et professionnel.</p>
+                <p>Klivio accompagne toutes celles et ceux qui souhaitent apprendre, évoluer et révéler leur potentiel.
+                    Notre catalogue rassemble des formations accessibles et concrètes autour du développement personnel
+                    et professionnel.</p>
                 <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre
-                approche éducative. Nous nous engageons à assurer une rémunération
-                équitable pour les créateurs de contenu, reconnaissant la qualité de leur
-                travail.</p>
-                
+                    approche éducative. Nous nous engageons à assurer une rémunération
+                    équitable pour les créateurs de contenu, reconnaissant la qualité de leur
+                    travail.</p>
+
                 <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité
-                écessaire pour explorer divers sujets. La transparence est au cœur de notre
-                démarche, garantissant une clarté totale sur les formations que les
-                instructeurs proposent. Ensemble, ces valeurs forment le socle d'une
-                ducation enrichissante et équitable, guidant notre mission d'offrir des
-                pportunités d'apprentissage de qualité</p>
-                <p>Notre ambition : vous donner les clés pour progresser durablement, à votre rythme et selon vos envies.</p>
+                    écessaire pour explorer divers sujets. La transparence est au cœur de notre
+                    démarche, garantissant une clarté totale sur les formations que les
+                    instructeurs proposent. Ensemble, ces valeurs forment le socle d'une
+                    ducation enrichissante et équitable, guidant notre mission d'offrir des
+                    pportunités d'apprentissage de qualité</p>
+                <p>Notre ambition : vous donner les clés pour progresser durablement, à votre rythme et selon vos
+                    envies.</p>
             </div>
         </section>
 
         <section class="section contact-section" id="contact">
             <div class="container">
                 <h2 class="center-heading">Contactez-nous</h2>
-                <p class="contact-intro">Une question sur une formation ou envie de rejoindre Klivio comme formateur ? Écrivez-nous.</p>
+                <p class="contact-intro">Une question sur une formation ou envie de rejoindre Klivio comme formateur ?
+                    Écrivez-nous.</p>
                 <form class="contact-form" action="mailto:contact@klivio.fr" method="post" enctype="text/plain">
                     <div class="field">
                         <label for="contact-name">Nom</label>
-                        <input id="contact-name" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
+                        <input id="contact-name" name="nom" type="text" autocomplete="name" placeholder="Votre nom"
+                            required>
                     </div>
                     <div class="field">
                         <label for="contact-email">Adresse e-mail</label>
-                        <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+                        <input id="contact-email" name="email" type="email" autocomplete="email"
+                            placeholder="vous@exemple.fr" required>
                     </div>
                     <div class="field field-full">
                         <label for="contact-message">Votre message</label>
-                        <textarea id="contact-message" name="message" placeholder="Comment pouvons-nous vous aider ?" required></textarea>
+                        <textarea id="contact-message" name="message" placeholder="Comment pouvons-nous vous aider ?"
+                            required></textarea>
                     </div>
                     <button class="button button-green" type="submit">Envoyer</button>
                 </form>
             </div>
         </section>
     </main>
-
     <footer class="site-footer">
         <div class="container">
             <div class="footer-main">
@@ -255,9 +294,10 @@
                 <div>
                     <h2>Coordonnées</h2>
                     <ul class="footer-contact">
-                        <li><i class="fa-solid fa-map-marker-alt"></i>  1 place République, 75003 Paris</li>
-                        <li><i class="fa-solid fa-phone"></i>  01.03.03.04.05</li>
-                        <li><i class="fa-solid fa-envelope"></i>  <a href="mailto:contact@klivio.fr">contact@klivio.fr</a></li>
+                        <li><i class="fa-solid fa-map-marker-alt"></i> 1 place République, 75003 Paris</li>
+                        <li><i class="fa-solid fa-phone"></i> 01.03.03.04.05</li>
+                        <li><i class="fa-solid fa-envelope"></i> <a
+                                href="mailto:contact@klivio.fr">contact@klivio.fr</a></li>
                     </ul>
                 </div>
                 <div class="footer-buttons">
@@ -277,5 +317,6 @@
             </div>
         </div>
     </footer>
+    <script src="menu.js" defer></script>
 </body>
 </html>
