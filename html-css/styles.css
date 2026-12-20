@@ -259,7 +259,6 @@ button, input, textarea {
     position: relative;
     aspect-ratio: 1.55 / 1;
     margin-bottom: 0.8rem;
-    overflow: hidden;
     border-radius: 4px;
     background: var(--green);
 }
@@ -282,7 +281,7 @@ button, input, textarea {
     color: var(--navy);
     position: absolute;
     right: 0.55rem;
-    bottom: 0.45rem;
+    bottom: -1rem;
     display: flex;
     align-items: baseline;
     gap: 0.5rem;
@@ -416,6 +415,10 @@ button, input, textarea {
     color: var(--green);
 }
 
+.feature-reverse i {
+    color: var(--white);
+}
+
 .feature-list {
     display: grid;
     gap: 0.75rem;
@@ -431,12 +434,6 @@ button, input, textarea {
 }
 
 
-.feature-reverse {
-    grid-template-columns: 1fr 1fr;
-}
-.feature-reverse i {
-    color: var(--white);
-}
 
 .author-section {
     color: var(--navy);
@@ -445,10 +442,6 @@ button, input, textarea {
 
 .author-section .feature p {
     color: rgb(20 33 59 / 82%);
-}
-
-.author-section .feature-list li::before {
-    color: var(--navy);
 }
 
 .feature .author-cta {
@@ -814,7 +807,7 @@ button, input, textarea {
         font-size: 0.78rem;
     }
 
-    .testimonial-grid, .feature, .feature-reverse {
+    .testimonial-grid, .feature{
         grid-template-columns: 1fr;
     }
 
@@ -824,10 +817,6 @@ button, input, textarea {
 
     .feature img {
         min-height: 210px;
-    }
-
-    .feature-reverse img {
-        order: 2;
     }
 
     .contact-form {
